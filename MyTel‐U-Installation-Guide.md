@@ -18,11 +18,14 @@ The minimum version required to run a WinUI 3 application is Windows 10 (1803+).
 To install the MyTel-U aplication you can go to the [Releases](https://github.com/GID0317/MyTel-U_WinUI3/releases) page and pick the latest version of the MyTel-U Aplication (Recomended):\
 ![image](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/b658f28d-f3a9-4788-925f-b49ea334fe97)
 After that, download the ‘MyTel_UProto_x.x.x.x_x64.zip’ file. Once the download is complete, extract the zip file by right-clicking on it and selecting ‘Extract All’, then click ‘Extract’.
-![image](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/57011e43-1d78-47f3-a6f1-046b2d7fc433)
-After that, double-click on the ‘MyTel_UProto_x.x.x.x_x64.cer’ file (this allows us to install the MSIX without error). Click ‘Install’, then select ‘Local Machine’ on the store location and press ‘Next’. You will see a UAC dialog; select ‘Yes’. Click ‘Browse’, then click ‘Trusted Root Certification Authorities’ and press ‘OK’. Click ‘Next’ and then ‘Finish’. You will see a message saying ‘The import was successful’. And that’s it for the certification step.
-Step 1
-Step 2
-Step 3
-(Replace “Step 1”, etc., with the actual steps to install your installer.)
+![image](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/57011e43-1d78-47f3-a6f1-046b2d7fc433)\
+
+After that, double-click on the ‘MyTel_UProto_x.x.x.x_x64.cer’ file (this allows us to install the MSIX without error). Click ‘Install’, then select ‘Local Machine’ on the store location and press ‘Next’. You will see a UAC dialog; select ‘Yes’. Click ‘Browse’, then click ‘Trusted Root Certification Authorities’ and press ‘OK’. Click ‘Next’ and then ‘Finish’. You will see a message saying ‘The import was successful’. And that’s it for the certification step.\
+![image](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/ad1b4c1f-d828-4d68-b350-cde8786543fe)\
+After that, double-click on the ‘MyTel_UProto_x.x.x.x_x64.msix’ file and press ‘Install’. Once done, you have successfully installed the MyTel-U application on your Windows system. If you encounter an error during installation, it may mean something went wrong in the certification step, so please follow the steps carefully.
+
+If you’ve successfully installed it, it will look like this. You can find it in the Start menu under the ‘All Apps’ section.\
+![image](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/55a1702e-1f58-4b63-9532-ac09228894e5)\
+![Screenshot 2023-11-05 150231](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/4a28e0a9-e01a-4282-a1d7-7611373cf623)
 
 That’s it! You should now have MyTel-U installed and running on your system. If you encounter any issues, please check the [Troubleshooting Guide] or submit a [Bug Report].
