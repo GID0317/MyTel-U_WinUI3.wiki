@@ -1,18 +1,21 @@
 Welcome to the MyTel-U installation guide. This guide will walk you through the process of installing and running the MyTel-U app on your system.
 
-**Table of Contents** n\
-Preparation Before Installing
-How to Run
+**Table of Contents**\
+Preparation Before Installing\
+How to Run\
 How to Install Installer
 
-**Preparation Before Installing** n\
-Before you install MyTel-U, make sure your system meets the following requirements:
+**Preparation Before Installing**\
+Before you install MyTel-U, make sure your system meets the following requirements. To check this, you can go to Settings > System, scroll down and select ‘About’. You will find the Windows specification under ‘Device specification’
+![image](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/76bbdaec-f229-40a6-9b81-433aeda7b0fc)
+
+
 Requirement 1
 Requirement 2
 Requirement 3
 (Replace “Requirement 1”, etc., with the actual system requirements for your app.)
 
-**How to Run** n\
+**How to Run**\
 Follow these steps to run the MyTel-U app:
 
 Step 1
@@ -20,7 +23,7 @@ Step 2
 Step 3
 (Replace “Step 1”, etc., with the actual steps to run your app.)
 
-**How to Install Installer** n\
+**How to Install Installer**\
 Follow these steps to install the MyTel-U installer:
 
 Step 1
