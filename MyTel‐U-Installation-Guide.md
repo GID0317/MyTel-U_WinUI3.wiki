@@ -24,7 +24,7 @@ After that, double-click on the ‘MyTel_UProto_x.x.x.x_x64.cer’ file (this al
 ![image](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/ad1b4c1f-d828-4d68-b350-cde8786543fe)\
 After that, double-click on the ‘MyTel_UProto_x.x.x.x_x64.msix’ file and press ‘Install’. Once done, you have successfully installed the MyTel-U application on your Windows system. If you encounter an error during installation, it may mean something went wrong in the certification step, so please follow the steps carefully.
 
-If you’ve successfully installed it, it will look like this. You can find it in the Start menu under the ‘All Apps’ section.\
+If you’ve successfully installed it, it will look like this. You can find it in the Start menu Recommendation section or under the ‘All Apps’ section.\
 ![image](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/55a1702e-1f58-4b63-9532-ac09228894e5)\
 ![Screenshot 2023-11-05 150231](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/4a28e0a9-e01a-4282-a1d7-7611373cf623)
 
