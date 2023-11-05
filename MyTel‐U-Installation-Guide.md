@@ -9,6 +9,10 @@ How to Install Installer
 Before you install MyTel-U, make sure your system meets the following requirements. To check this, you can go to Settings > System, scroll down and select ‘About’. You will find the Windows specification under ‘Device specification’
 ![image](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/76bbdaec-f229-40a6-9b81-433aeda7b0fc)
 
+If you using Windows 10 you can press windows + r and type winver then press enter and you will see the winver dialog
+![image](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/88c8201a-73ee-41c1-84c3-0f8154677400)
+
+
 
 Requirement 1
 Requirement 2
