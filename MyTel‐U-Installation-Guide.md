@@ -45,4 +45,4 @@ If you've successfully installed it, it will look like this. You can find it in 
 
 ![App Screenshot](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/4a28e0a9-e01a-4282-a1d7-7611373cf623)
 
-Congratulations! You should now have MyTel-U installed and running on your system. If you encounter any issues, please submit a [Bug Report](https://github.com/GID0317/MyTel-U_WinUI3/issues/new/choose).
+Congratulations \(￣︶￣*\)) You should now have MyTel-U installed and running on your system. If you encounter any issues, please submit a [Bug Report](https://github.com/GID0317/MyTel-U_WinUI3/issues/new/choose)!
