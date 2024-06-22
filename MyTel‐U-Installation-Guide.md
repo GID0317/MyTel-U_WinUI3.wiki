@@ -1,6 +1,4 @@
-Sure, I can help you improve your GitHub wiki page. Here's a revised version:
-
-# Welcome to the MyTel-U Installation Guide
+# Welcome to the My Tel-U Launcher Installation Guide
 
 This guide will assist you in installing and running the My Tel-U Launcher on your system.
 
