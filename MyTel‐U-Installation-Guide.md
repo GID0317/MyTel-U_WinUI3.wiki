@@ -17,11 +17,11 @@ If you're using Windows 10, press `Windows + R`, type `winver`, and press `Enter
 
 ![Winver Dialog](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/88c8201a-73ee-41c1-84c3-0f8154677400)
 
-The minimum version required to run a WinUI 3 application is Windows 10 (1803+). Please ensure your system meets this requirement to successfully run MyTel-U applications. Regularly update your Windows version to the latest version for optimal performance. If you're already using Windows 11 or a version beyond the minimum requirement, you should be able to run the MyTel-U app without any issues.
+The minimum version required to run a WinUI 3 application is Windows 10 (1803+). Please ensure your system meets this requirement to successfully run My Tel-U Launcher applications. Regularly update your Windows version to the latest version for optimal performance. If you're already using Windows 11 or a version beyond the minimum requirement, you should be able to run the My Tel-U Launcher without any issues.
 
 ## Installation Process
 
-To install the MyTel-U application, navigate to the [Releases](https://github.com/GID0317/MyTel-U_WinUI3/releases) page and select the latest version of the MyTel-U Application (Recommended).
+To install the My Tel-U Launcher application, navigate to the [Releases](https://github.com/GID0317/MyTel-U_WinUI3/releases) page and select the latest version of the My Tel-U Launcher Application (Recommended).
 
 ![Releases Page](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/b658f28d-f3a9-4788-925f-b49ea334fe97)
 
