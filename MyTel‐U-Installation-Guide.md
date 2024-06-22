@@ -29,11 +29,24 @@ Download the `MyTel_UProto_x.x.x.x_x64.zip` file. Once the download is complete,
 
 ![Extract Zip](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/57011e43-1d78-47f3-a6f1-046b2d7fc433)
 
-Next, double-click on the `MyTel_UProto_x.x.x.x_x64.cer` file (this allows us to install the MSIX without error). Click `Install`, select `Local Machine` on the store location, and press `Next`. When the UAC dialog appears, select `Yes`. Click `Browse`, then click `Trusted Root Certification Authorities` and press `OK`. Click `Next` and then `Finish`. A message saying `The import was successful` will appear, indicating the completion of the certification step.
+This is how it will appear once you have successfully extracted the ZIP file.
+![Screenshot 2024-06-23 011023](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/671eaef4-96f7-4dac-8d50-a70c8525cd06)
+
+Next, double-click on the `MyTel_UProto_x.x.x.x_x64.cer` file (this allows us to install the MSIX without error). Click `Install`
+![image](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/05c82132-e415-42e8-9aa1-acb0580f4926)
+
+select `Local Machine` on the store location, and press `Next`. When the UAC dialog appears, select `Yes`. 
+![image](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/b98a2dd5-6297-4900-bf5c-3b32e31f0452)
+
+Click `Browse`, then click `Trusted Root Certification Authorities` and press `OK`. Click `Next` and then `Finish`. 
+![image](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/6605db4d-8a52-4c66-bad5-65d042edb700)
+
+A message saying `The import was successful` will appear, indicating the completion of the certification step.
 
 ![Certification Step](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/ad1b4c1f-d828-4d68-b350-cde8786543fe)
 
 Finally, double-click on the `MyTel_UProto_x.x.x.x_x64.msix` file and press `Install`. Once done, you have successfully installed the MyTel-U application on your Windows system. If you encounter an error during installation, it may mean something went wrong in the certification step, so please follow the steps carefully.
+![image](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/d2200276-2873-4517-97fb-4f9ecef48a1b)
 
 ## Running the Application
 
