@@ -2,7 +2,7 @@ Sure, I can help you improve your GitHub wiki page. Here's a revised version:
 
 # Welcome to the MyTel-U Installation Guide
 
-This guide will assist you in installing and running the MyTel-U app on your system.
+This guide will assist you in installing and running the My Tel-U Launcher on your system.
 
 ## Table of Contents
 1. [Preparation Before Installation](#preparation-before-installation)
