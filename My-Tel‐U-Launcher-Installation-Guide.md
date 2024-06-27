@@ -6,7 +6,6 @@ This guide will assist you in installing and running the My Tel-U Launcher on yo
 1. [Preparation Before Installation](#preparation-before-installation)
 2. [Installation Process](#installation-process)
 3. [Running the Application](#running-the-application)
-
 ## Preparation Before Installation
 
 Before installing MyTel-U, ensure your system meets the following requirements. You can verify this by navigating to `Settings > System`, scrolling down, and selecting `About`. Your Windows specification will be listed under `Device specification`.
@@ -17,7 +16,17 @@ If you're using Windows 10, press `Windows + R`, type `winver`, and press `Enter
 
 ![Winver Dialog](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/88c8201a-73ee-41c1-84c3-0f8154677400)
 
-The minimum version required to run a WinUI 3 application is Windows 10 (1803+). Please ensure your system meets this requirement to successfully run My Tel-U Launcher applications. Regularly update your Windows version to the latest version for optimal performance. If you're already using Windows 11 or a version beyond the minimum requirement, you should be able to run the My Tel-U Launcher without any issues.
+To run a WinUI 3 application, your system must meet the following criteria:
+
+1. **Minimum Windows Version:**
+   - Windows 10 (1803+) or Windows 11 (64-bit systems)
+
+2. **Runtime Requirements:**
+   - Ensure you have either [.NET 7 or .NET 8 Runtime](https://dotnet.microsoft.com/en-us/download) installed.
+   - If not already installed, start the program, and you'll be prompted to download and install it.
+
+Remember to regularly update your Windows version for optimal performance. If you're already using Windows 11 or a version beyond the minimum requirement, you should be able to run the My Tel-U Launcher without any issues.
+
 
 ## Installation Process
 
