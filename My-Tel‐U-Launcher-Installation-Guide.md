@@ -10,11 +10,17 @@ This guide will assist you in installing and running the My Tel-U Launcher on yo
 
 Before installing MyTel-U, ensure your system meets the following requirements. You can verify this by navigating to `Settings > System`, scrolling down, and selecting `About`. Your Windows specification will be listed under `Device specification`.
 
-![System Requirements](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/76bbdaec-f229-40a6-9b81-433aeda7b0fc)
+<div style="display: flex; align-items: center;">
+    <img src="https://github.com/user-attachments/assets/a65db1be-9213-4229-a8ea-1ec06fb840be" alt="image" width="170"/>
+    <img src="https://github.com/user-attachments/assets/c2add3c1-b3e1-4209-ada2-772e49661699" alt="System Requirements" width="700"/>
+</div>
 
 If you're using Windows 10, press `Windows + R`, type `winver`, and press `Enter` to view the winver dialog.
 
-![Winver Dialog](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/88c8201a-73ee-41c1-84c3-0f8154677400)
+<div style="display: flex; align-items: center;">
+    <img src="https://github.com/user-attachments/assets/e5bf5ea0-6ad4-4685-99f5-e920747616cd" alt="image" width="590"/>
+    <img src="https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/88c8201a-73ee-41c1-84c3-0f8154677400" alt="System Requirements" width="280"/>
+</div>
 
 To run a WinUI 3 application, your system must meet the following criteria:
 
@@ -34,28 +40,33 @@ To install the My Tel-U Launcher application, navigate to the [Releases](https:/
 
 ![Releases Page](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/b658f28d-f3a9-4788-925f-b49ea334fe97)
 
-Download the `MyTel_UProto_x.x.x.x_x64.zip` file. Once the download is complete, extract the zip file by right-clicking on it, selecting `Extract All`, and clicking `Extract`.
+Download the `MyTel_UProto_x.x.x.x_x64.zip` file. Once the download is complete, extract the zip file by right-clicking on it, selecting `Extract All`, and clicking `Extract`. This is how it will appear once you have successfully extracted the ZIP file.
 
-![Extract Zip](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/57011e43-1d78-47f3-a6f1-046b2d7fc433)
+<div style="display: flex; align-items: center;">
+    <img src="https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/57011e43-1d78-47f3-a6f1-046b2d7fc433" alt="image" width="300"/>
+<img src="https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/671eaef4-96f7-4dac-8d50-a70c8525cd06" alt="image" width="700"/>
+</div>
 
-This is how it will appear once you have successfully extracted the ZIP file.
-![Screenshot 2024-06-23 011023](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/671eaef4-96f7-4dac-8d50-a70c8525cd06)
+Next, double-click on the `MyTel_UProto_x.x.x.x_x64.cer` file (this allows us to install the MSIX without error). Click `Install`, Then select `Local Machine` on the store location, and press `Next`. When the UAC dialog appears, select `Yes`.
 
-Next, double-click on the `MyTel_UProto_x.x.x.x_x64.cer` file (this allows us to install the MSIX without error). Click `Install`
-![image](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/05c82132-e415-42e8-9aa1-acb0580f4926)
-
-select `Local Machine` on the store location, and press `Next`. When the UAC dialog appears, select `Yes`. 
-![image](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/b98a2dd5-6297-4900-bf5c-3b32e31f0452)
+<div style="display: flex; align-items: center;">
+    <img src="https://github.com/user-attachments/assets/7bb38094-2e88-492b-aa55-d782f7a71d0a" alt="image" width="400"/>
+    <img src="https://github.com/user-attachments/assets/321086fa-e139-4a63-8ff3-0e37409d1c09" alt="System Requirements" width="500"/>
+</div>
 
 Click `Browse`, then click `Trusted Root Certification Authorities` and press `OK`. Click `Next` and then `Finish`. 
-![image](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/6605db4d-8a52-4c66-bad5-65d042edb700)
 
+<div style="display: flex; align-items: center;">
+    <img src="https://github.com/user-attachments/assets/ccd8b58c-9b85-4c0e-84c0-137ff8224d2b" alt="image" width="400"/>
+    <img src="https://github.com/user-attachments/assets/25f67cdc-bf94-429e-89a8-b25e246c26a4" alt="System Requirements" width="400"/>
+</div>
 A message saying `The import was successful` will appear, indicating the completion of the certification step.
 
 ![Certification Step](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/ad1b4c1f-d828-4d68-b350-cde8786543fe)
 
 Finally, double-click on the `MyTel_UProto_x.x.x.x_x64.msix` file and press `Install`. Once done, you have successfully installed the MyTel-U application on your Windows system. If you encounter an error during installation, it may mean something went wrong in the certification step, so please follow the steps carefully.
-![image](https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/d2200276-2873-4517-97fb-4f9ecef48a1b)
+
+<img src="https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/d2200276-2873-4517-97fb-4f9ecef48a1b" alt="image" width="500"/>
 
 ## Running the Application
 
