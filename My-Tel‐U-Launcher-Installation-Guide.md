@@ -28,7 +28,7 @@ To run a WinUI 3 application, your system must meet the following criteria:
    - Windows 10 (1803+) or Windows 11 (64-bit systems)
 
 2. **Runtime Requirements:**
-   - Ensure you have either [.NET 7 Runtime or .NET 8 Runtime](https://dotnet.microsoft.com/en-us/download) installed.
+   - Ensure you have either [.NET 8 Runtime or Newer](https://dotnet.microsoft.com/en-us/download) installed.
    - If not already installed, start the program, and you'll be prompted to download and install it.
 
 Remember to regularly update your Windows version for optimal performance. If you're already using Windows 11 or a version beyond the minimum requirement, you should be able to run the My Tel-U Launcher without any issues.
